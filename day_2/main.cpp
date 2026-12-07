@@ -3,8 +3,8 @@
 #include <vector>
 #include <print>
 
-static std::string fwaypoints = "waypoints.txt";
-static std::string fprogram = "input.txt";
+constexpr std::string fwaypoints = "waypoints.txt";
+constexpr std::string fprogram = "input.txt";
 
 int get_steps_to_next_waypoint(std::string const &input, const char& nxt_char, int cursor_pos) {
     int steps = 1;
@@ -25,7 +25,7 @@ void part_one(const std::string waypoints, const std::string program) {
     std::println("cursor done at : {}", cursor);
 }
 
-void part_two(std::string waypoints, std::string program) {
+void part_two(const std::string waypoints, std::string program) {
     int cursor = 0;
     std::vector<int> outputs;
     while (program.size() != 0) {
